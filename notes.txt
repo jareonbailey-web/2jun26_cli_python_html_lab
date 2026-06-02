@@ -1,0 +1,13 @@
+echo "# 2jun26_cli_python_html_lab" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/jareonbailey-web/2jun26_cli_python_html_lab.git
+git push -u origin main
+
+…or push an existing repository from the command line
+git remote add origin https://github.com/jareonbailey-web/2jun26_cli_python_html_lab.git
+git branch -M main
+git push -u origin main
+
